@@ -3,6 +3,8 @@
 I am a passionate **Technology Enthusiast** and **Problem Solver**, constantly refining my skills in Data Structures and Algorithms (DSA) through continuous learning and practice. Currently pursuing my Bachelor’s degree in Information Technology at Sreenidhi Institute of Science and Technology, I thrive on tackling algorithmic challenges and optimizing solutions. With a strong foundation in programming and a curiosity for emerging technologies, I embrace new challenges as opportunities for growth. My dedication to problem-solving drives me to explore efficient techniques, enhance my analytical thinking, and contribute meaningfully to the ever-evolving tech landscape. 🚀
 
 ---
+![Profile Views](https://komarev.com/ghpvc/?username=sangeereddy30&color=blue)
+
 
 ## 🚀 About Me:
 - 🔭I am currently learning some emerging technologies and diving into them.
