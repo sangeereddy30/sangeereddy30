@@ -1,100 +1,162 @@
-## Hi there! 👋 I'm Sangeetha Reddy Pulicherla! 
+# Hi there! 👋 I'm Sangeetha Reddy Pulicherla
 
-I am a passionate **Technology Enthusiast** and **Problem Solver**, constantly refining my skills in Data Structures and Algorithms (DSA) through continuous learning and practice. Currently pursuing my Bachelor’s degree in Information Technology at Sreenidhi Institute of Science and Technology, I thrive on tackling algorithmic challenges and optimizing solutions. With a strong foundation in programming and a curiosity for emerging technologies, I embrace new challenges as opportunities for growth. My dedication to problem-solving drives me to explore efficient techniques, enhance my analytical thinking, and contribute meaningfully to the ever-evolving tech landscape. 🚀
+### AI/ML | Generative AI | Data Engineering | Software Development
 
----
-![Profile Views](https://komarev.com/ghpvc/?username=sangeereddy30&color=blue)
+I'm a **B.Tech Information Technology graduate from Sreenidhi Institute of Science and Technology (SNIST)** with a strong interest in building intelligent applications and data-driven solutions.
 
+I'm passionate about **Artificial Intelligence, Generative AI, and Data Engineering**, with hands-on experience developing machine learning applications, RAG-based systems, data pipelines, and full-stack applications.
 
-## 🚀 About Me:
-- 🔭I am currently learning some emerging technologies and diving into them.
-- 🌱 I’m currently learning some of the  **DSA** Algorithms and working on some DSA projects
-- 💬 Ask me about **Python, Java, Data Structures & Algorithms**
-- 📫 How to reach me: **[sangeethareddypulicharla@gmail.com]**
-- ⚡ Fun fact: **[🏗️ I break things just to fix them again! (a.k.a. debugging)]**
+I enjoy exploring emerging technologies, solving real-world problems, and continuously strengthening my technical foundations. I'm particularly interested in building scalable systems that combine data engineering with AI capabilities. 🚀
 
 ---
 
-## 💻 Tech Stack:
+## 🚀 About Me
 
- <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white">
-<!--   <img src="https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"> -->
-  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white">
-  <img src="https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=sqlite&logoColor=white">
-  <img src="https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
-  <img src="https://img.shields.io/badge/-Machine%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white">
-  <img src="https://img.shields.io/badge/-Data%20Science-25A162?style=flat-square&logo=scipy&logoColor=white">
-  <img src="https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
-  <img src="https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/-OOP-1F618D?style=flat-square&logo=codeforces&logoColor=white">
-  <img src="https://img.shields.io/badge/-DBMS-FF5733?style=flat-square&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/-Computer%20Networks-008080?style=flat-square&logo=cisco&logoColor=white">
-  <img src="https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
-  <img src="https://img.shields.io/badge/-Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white">
-  <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
-  <img src="https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white">
-  <img src="https://img.shields.io/badge/-Generative%20AI-800080?style=flat-square&logo=openai&logoColor=white">
-  <img src="https://img.shields.io/badge/-Robotics-FFAA00?style=flat-square&logo=nasa&logoColor=white">
-<img src="https://img.shields.io/badge/-UI/UX-0099ff?style=flat-square&logo=figma&logoColor=white">
-
-</div>
-
-
----
-## 🏅 Coding Profiles:
-- **LeetCode**: [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/sangeereddy30/)  
-- **Codeforces**: [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/sangeethareddypulicharla)  
-- **CodeChef**: [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/sangeereddy30)  
-- **HackerRank**: [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/sangeethareddyp1)  
-- **GeeksforGeeks**: [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-0F9D58?style=flat-square&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/sangeethvxy0/)  
+- 🎓 B.Tech in Information Technology | SNIST (2022–2026)
+- 💡 Interested in **Data Engineering, Generative AI, Machine Learning & Agentic AI**.
+- 🔭 Exploring intelligent AI applications, RAG systems, and end-to-end data pipelines.
+- 🌱 Currently strengthening my knowledge of **Python, SQL, Data Engineering, and Agentic AI**.
+- 💻 Experienced with Python, FastAPI, SQL, MongoDB, Kafka, Airflow, and Generative AI tools.
+- 📫 Reach me at: **sangeethareddypulicharla@gmail.com**
+- ⚡ Fun fact: I break things just to fix them again. (Debugging is a lifestyle!)
 
 ---
 
+## 🛠️ Tech Stack
 
-## 🏆 Certifications:
-- ✅ **[Generative AI]** - *[GUVI Geek Networks IITM Research Park]*  
-- ✅ **[Micro-Certification-Flow-Designing]** - *[servicenow]*  
-- ✅ **[Walmart USA-Advanced Software Engineering Job Simulation]** - *[Forage and WALMART]*  
-- ✅ **[Java]** - *[HackerRank]*  
-- ✅ **[SAWIT.AI Learnathon]** - *[HCL Tech]*
--✅ **[Problem Solving (Intermediate)]** - *[HackerRank]*
+**Programming Languages**
 
-📜 _Check out all my certifications on [LinkedIn](https://www.linkedin.com/in/pulicherla30/)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**AI / Machine Learning / Generative AI**
+
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/LLM_APIs-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+**Data Engineering & Databases**
+
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+**Web Development & Frameworks**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ---
 
-## 🚀 Projects:
-### 🌟 Featured Projects:
-- 🔹 **[The Password Generator Webpage ]**  
-  🛠 * A simple web application that helps users generate secure passwords. The application allows users to customize their passwords by selecting uppercase letters, lowercase letters, special characters, and numbers.*
-  
-- 🔹 **[Fake currency detection uses image processinge]**  
-  🛠 * It examines to analyze security features like watermarks, threads, and texture patterns. A camera or scanner captures the note, and tools like OpenCV and MATLAB extract key features after preprocessing. Machine learning or pattern-matching algorithms then classify the note as real or counterfeit*
+## 💻 Featured Projects
 
-  
-- 🔹 **[Pit Patrol Bot]**  
-  🛠 * The Pit Patrol Bot is an 100 percent autonomous robotic system designed to detect pits in forests using ultrasonic, IR, PIR sensors, and the OV7670 camera module. It enhances safety by identifying hazardous pits and alerting authorities for preventive action.*
+### 🤖 1. Enterprise Document Q&A – RAG Application
+- Developed a document question-answering system for querying enterprise documents and policies.
+- Supports 100+ multi-page PDF documents with contextual retrieval and multi-turn conversations.
+- Implemented document chunking, embeddings, semantic search, and page-level source citations.
+- **Technologies:** Python, Gemini API, FAISS, RAG, Embeddings.
 
-- 🔹 **[Coin Segregation]**  
-  🛠 * Designed a smart robotic system that can automatically sort coins based on their size, weight, or material, utilizing a combination of sensors, actuators, and intelligent processing.*
-  
-- 🔹 **[Spam Mail Detection using Machine Learning]**  
-  🛠 * This project implements a Spam Detection System using Machine Learning techniques. The model is trained to classify messages as Spam or Not Spam (Ham) based on text content.The classifier uses Multinomial Naïve Bayes, a common algorithm for text classification, and applies the Bag-of-Words (BoW) model to convert text into numerical features.*
+### 📊 2. YouTube Trending Data Pipeline & Dashboard
+- Built a data pipeline to collect and process trending YouTube video information using the YouTube Data API.
+- Stored processed data in MongoDB Atlas and developed an interactive dashboard for exploring video trends and engagement metrics.
+- **Technologies:** Python, YouTube Data API, MongoDB Atlas, Streamlit, Pandas, Plotly.
 
-🔗 _Check out more projects in my [GitHub Repositories](https://github.com/sangeereddy30?tab=repositories)_  
+### 🛒 3. End-to-End E-Commerce Data Engineering Platform
+- Developing a data engineering platform using the Olist e-commerce dataset.
+- Focused on transforming raw e-commerce data into structured datasets for analyzing sales, customer behavior, payments, and delivery performance.
+- Exploring pipeline orchestration, data integration, and scalable data processing.
+- **Technologies:** Python, SQL, PostgreSQL, Apache Airflow, APIs.
+
+### 🌐 4. MERN Productivity Hub
+- Developed a full-stack productivity application integrating task management, notes, private diary, and cloud storage features.
+- Implemented JWT authentication, Redis-based session management, and modular backend services.
+- **Technologies:** MongoDB, Express.js, React, Node.js, Redis, JWT.
+
+### 👁️ 5. Enhanced Vision and Speech-Driven Mouse-Less HCI System
+- Developed a hands-free computer interaction system using hand gestures and voice commands.
+- Integrated real-time hand tracking, gesture recognition, and speech recognition to control mouse operations.
+- **Technologies:** Python, Flask, OpenCV, MediaPipe, PyAutoGUI, SpeechRecognition.
+
+🔗 **Explore more projects:** [GitHub Repositories](https://github.com/sangeereddy30?tab=repositories)
 
 ---
-## 🎯 Connect with Me:
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pulicherla30/)  
-[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/sangeereddy3008)  
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sangeereddy30)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=flat-square&logo=Google-Chrome&logoColor=white)](https://sangeereddy30.github.io/Sangeetha-Portfolio/) 
+
+## 💼 Internships & Experience
+
+- **AWS Data Engineering Virtual Internship** – AICTE / AWS
+- **Google AI-ML Virtual Internship** – AICTE / Google
+- **Data Analytics Apprentice** – MedTourEasy
+- **Project Mentor** – The Robotics Club, SNIST
+- **Technical Coordinator & Technical Head** – ROBOVEDA, The Robotics Club, SNIST
 
 ---
 
-## Feel free to star some of my repositories and follow me for more cool projects!
+## 🏅 Certifications
+
+- Generative AI – GUVI Geek Networks, IITM Research Park
+- Micro-Certification: Flow Designer – ServiceNow
+- Advanced Software Engineering Job Simulation – Walmart / Forage
+- Java – HackerRank
+- SAWIT.AI Learnathon – HCLTech
+- Problem Solving (Intermediate) – HackerRank
+
+📜 [View my certifications and credentials on LinkedIn](https://www.linkedin.com/in/pulicherla30/)
+
+---
+
+## 👩‍💻 Coding Profiles
+
+- [LeetCode](https://leetcode.com/u/sangeereddy30/)
+- [Codeforces](https://codeforces.com/profile/sangeethareddypulicharla)
+- [CodeChef](https://www.codechef.com/users/sangeereddy30)
+- [HackerRank](https://www.hackerrank.com/profile/sangeethareddyp1)
+- [GeeksforGeeks](https://www.geeksforgeeks.org/user/sangeethvxy0/)
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sangeereddy30&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sangeereddy30&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=sangeereddy30&theme=tokyonight&hide_border=true)
+
+---
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pulicherla30/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sangeereddy30)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/sangeereddy30/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sangeethareddypulicharla@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sangeereddy30.github.io/Sangeetha-Portfolio/)
+
+---
+
+⭐ *Always learning, building, and exploring what's possible with technology.*
+
+**Thanks for visiting my profile!** 🚀
