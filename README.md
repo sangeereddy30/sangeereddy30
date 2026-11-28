@@ -153,7 +153,6 @@ Developed a hands-free computer interaction system using hand gestures and voice
 |:---|:---|
 | AWS / AICTE | Data Engineering Virtual Intern |
 | Google / AICTE | AI-ML Virtual Intern |
-| MedTourEasy | Data Analytics Apprentice |
 | The Robotics Club, SNIST | Project Mentor |
 | ROBOVEDA, SNIST | Technical Coordinator & Technical Head |
 
